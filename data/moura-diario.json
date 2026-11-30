@@ -4,23 +4,10 @@
     "label": "MOURA - 14840000"
   },
   "source": "ANA HidroWebService",
-  "generated_at": "2026-11-29T23:54:42-03:00",
+  "generated_at": "2026-11-30T02:51:23-03:00",
   "status": "ok",
   "aggregation": "1 registro por dia; nível principal = média diária das leituras disponíveis",
   "records": [
-    {
-      "date": "2026-10-25",
-      "level_avg_m": 4.858,
-      "level_min_m": 4.85,
-      "level_max_m": 4.87,
-      "level_first_m": 4.87,
-      "level_last_m": 4.85,
-      "level_avg_cm": 485.83,
-      "samples": 96,
-      "first_datetime": "2026-10-25 00:00:00",
-      "last_datetime": "2026-10-25 23:45:00",
-      "source": "api_ana"
-    },
     {
       "date": "2026-10-26",
       "level_avg_m": 4.842,
@@ -465,15 +452,28 @@
     },
     {
       "date": "2026-11-29",
-      "level_avg_m": 3.195,
+      "level_avg_m": 3.194,
       "level_min_m": 3.19,
       "level_max_m": 3.21,
       "level_first_m": 3.21,
       "level_last_m": 3.19,
-      "level_avg_cm": 319.46,
-      "samples": 89,
+      "level_avg_cm": 319.43,
+      "samples": 96,
       "first_datetime": "2026-11-29 00:00:00",
-      "last_datetime": "2026-11-29 22:00:00",
+      "last_datetime": "2026-11-29 23:45:00",
+      "source": "api_ana"
+    },
+    {
+      "date": "2026-11-30",
+      "level_avg_m": 3.184,
+      "level_min_m": 3.18,
+      "level_max_m": 3.19,
+      "level_first_m": 3.19,
+      "level_last_m": 3.18,
+      "level_avg_cm": 318.44,
+      "samples": 9,
+      "first_datetime": "2026-11-30 00:00:00",
+      "last_datetime": "2026-11-30 02:00:00",
       "source": "api_ana"
     }
   ]
