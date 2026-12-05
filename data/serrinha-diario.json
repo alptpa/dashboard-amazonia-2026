@@ -4,23 +4,10 @@
     "label": "SERRINHA - 14420000"
   },
   "source": "ANA HidroWebService",
-  "generated_at": "2026-12-04T22:46:29-03:00",
+  "generated_at": "2026-12-05T00:08:13-03:00",
   "status": "ok",
   "aggregation": "1 registro por dia; nível principal = média diária das leituras disponíveis",
   "records": [
-    {
-      "date": "2026-10-30",
-      "level_avg_m": 6.183,
-      "level_min_m": 6.14,
-      "level_max_m": 6.22,
-      "level_first_m": 6.22,
-      "level_last_m": 6.14,
-      "level_avg_cm": 618.25,
-      "samples": 96,
-      "first_datetime": "2026-10-30 00:00:00",
-      "last_datetime": "2026-10-30 23:45:00",
-      "source": "api_ana"
-    },
     {
       "date": "2026-10-31",
       "level_avg_m": 6.074,
@@ -295,6 +282,32 @@
       "source": "api_ana"
     },
     {
+      "date": "2026-11-21",
+      "level_avg_m": 5.092,
+      "level_min_m": 5.06,
+      "level_max_m": 5.13,
+      "level_first_m": 5.13,
+      "level_last_m": 5.06,
+      "level_avg_cm": 509.2,
+      "samples": 89,
+      "first_datetime": "2026-11-21 00:00:00",
+      "last_datetime": "2026-11-21 23:45:00",
+      "source": "api_ana"
+    },
+    {
+      "date": "2026-11-22",
+      "level_avg_m": 5.035,
+      "level_min_m": 5.01,
+      "level_max_m": 5.06,
+      "level_first_m": 5.06,
+      "level_last_m": 5.01,
+      "level_avg_cm": 503.49,
+      "samples": 96,
+      "first_datetime": "2026-11-22 00:00:00",
+      "last_datetime": "2026-11-22 23:45:00",
+      "source": "api_ana"
+    },
+    {
       "date": "2026-11-23",
       "level_avg_m": 4.991,
       "level_min_m": 4.97,
@@ -439,15 +452,15 @@
     },
     {
       "date": "2026-12-04",
-      "level_avg_m": 4.999,
+      "level_avg_m": 5.002,
       "level_min_m": 4.96,
-      "level_max_m": 5.04,
+      "level_max_m": 5.05,
       "level_first_m": 4.96,
-      "level_last_m": 5.04,
-      "level_avg_cm": 499.85,
-      "samples": 87,
+      "level_last_m": 5.05,
+      "level_avg_cm": 500.24,
+      "samples": 95,
       "first_datetime": "2026-12-04 00:00:00",
-      "last_datetime": "2026-12-04 21:30:00",
+      "last_datetime": "2026-12-04 23:30:00",
       "source": "api_ana"
     }
   ]
