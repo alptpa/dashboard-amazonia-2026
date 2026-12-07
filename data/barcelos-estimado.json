@@ -5,7 +5,7 @@
     "name": "BARCELOS"
   },
   "source": "Estimativa baseada nas estações Serrinha (14420000) e Moura (14840000)",
-  "generated_at": "2026-12-06T19:57:37-03:00",
+  "generated_at": "2026-12-06T22:11:16-03:00",
   "status": "ok",
   "official_warning": "Estimativa operacional. Não substitui a medição oficial da estação Barcelos 14480002.",
   "method": {
@@ -20,9 +20,9 @@
     "model": {
       "kind": "linear_regression",
       "coefficients": {
-        "serrinha_weight": 0.290974,
-        "moura_weight": 0.600569,
-        "intercept": -0.8177
+        "serrinha_weight": 0.291687,
+        "moura_weight": 0.602356,
+        "intercept": -0.827093
       },
       "overlap_days": 25,
       "mean_absolute_error_m": 0.028,
@@ -31,16 +31,16 @@
   },
   "latest": {
     "date": "2026-12-06",
-    "level_estimated_m": 2.594,
-    "serrinha_level_m": 5.236,
-    "moura_level_m": 3.144,
-    "serrinha_samples": 79,
-    "moura_samples": 77,
+    "level_estimated_m": 2.597,
+    "serrinha_level_m": 5.241,
+    "moura_level_m": 3.147,
+    "serrinha_samples": 87,
+    "moura_samples": 89,
     "source": "estimated_from_serrinha_moura"
   },
   "variation": {
-    "last_24h_m": 0.053,
-    "last_7d_m": -0.082,
+    "last_24h_m": 0.056,
+    "last_7d_m": -0.079,
     "trend": "subindo",
     "trend_basis": "estimated_daily_change"
   },
@@ -128,7 +128,7 @@
     },
     {
       "date": "2026-12-02",
-      "level_estimated_m": 2.497,
+      "level_estimated_m": 2.496,
       "serrinha_level_m": 4.889,
       "moura_level_m": 3.15,
       "serrinha_samples": 96,
@@ -164,11 +164,11 @@
     },
     {
       "date": "2026-12-06",
-      "level_estimated_m": 2.594,
-      "serrinha_level_m": 5.236,
-      "moura_level_m": 3.144,
-      "serrinha_samples": 79,
-      "moura_samples": 77,
+      "level_estimated_m": 2.597,
+      "serrinha_level_m": 5.241,
+      "moura_level_m": 3.147,
+      "serrinha_samples": 87,
+      "moura_samples": 89,
       "source": "estimated_from_serrinha_moura"
     }
   ]
