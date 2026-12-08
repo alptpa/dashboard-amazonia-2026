@@ -4,23 +4,10 @@
     "label": "MOURA - 14840000"
   },
   "source": "ANA HidroWebService",
-  "generated_at": "2026-12-07T22:09:38-03:00",
+  "generated_at": "2026-12-08T00:38:27-03:00",
   "status": "ok",
   "aggregation": "1 registro por dia; nível principal = média diária das leituras disponíveis",
   "records": [
-    {
-      "date": "2026-11-02",
-      "level_avg_m": 4.731,
-      "level_min_m": 4.71,
-      "level_max_m": 4.75,
-      "level_first_m": 4.75,
-      "level_last_m": 4.71,
-      "level_avg_cm": 473.11,
-      "samples": 96,
-      "first_datetime": "2026-11-02 00:00:00",
-      "last_datetime": "2026-11-02 23:45:00",
-      "source": "api_ana"
-    },
     {
       "date": "2026-11-03",
       "level_avg_m": 4.685,
@@ -179,28 +166,15 @@
     },
     {
       "date": "2026-11-15",
-      "level_avg_m": 3.626,
+      "level_avg_m": 3.59,
       "level_min_m": 3.59,
-      "level_max_m": 3.66,
-      "level_first_m": 3.66,
-      "level_last_m": 3.59,
-      "level_avg_cm": 362.56,
-      "samples": 96,
-      "first_datetime": "2026-11-15 00:00:00",
-      "last_datetime": "2026-11-15 23:45:00",
-      "source": "api_ana"
-    },
-    {
-      "date": "2026-11-16",
-      "level_avg_m": 3.563,
-      "level_min_m": 3.54,
       "level_max_m": 3.59,
       "level_first_m": 3.59,
-      "level_last_m": 3.54,
-      "level_avg_cm": 356.33,
-      "samples": 96,
-      "first_datetime": "2026-11-16 00:00:00",
-      "last_datetime": "2026-11-16 23:45:00",
+      "level_last_m": 3.59,
+      "level_avg_cm": 359.0,
+      "samples": 4,
+      "first_datetime": "2026-11-15 23:00:00",
+      "last_datetime": "2026-11-15 23:45:00",
       "source": "api_ana"
     },
     {
@@ -465,15 +439,28 @@
     },
     {
       "date": "2026-12-07",
-      "level_avg_m": 3.182,
+      "level_avg_m": 3.184,
       "level_min_m": 3.17,
-      "level_max_m": 3.21,
+      "level_max_m": 3.22,
       "level_first_m": 3.17,
-      "level_last_m": 3.21,
-      "level_avg_cm": 318.18,
-      "samples": 89,
+      "level_last_m": 3.22,
+      "level_avg_cm": 318.43,
+      "samples": 96,
       "first_datetime": "2026-12-07 00:00:00",
-      "last_datetime": "2026-12-07 22:00:00",
+      "last_datetime": "2026-12-07 23:45:00",
+      "source": "api_ana"
+    },
+    {
+      "date": "2026-12-08",
+      "level_avg_m": 3.22,
+      "level_min_m": 3.22,
+      "level_max_m": 3.22,
+      "level_first_m": 3.22,
+      "level_last_m": 3.22,
+      "level_avg_cm": 322.0,
+      "samples": 1,
+      "first_datetime": "2026-12-08 00:00:00",
+      "last_datetime": "2026-12-08 00:00:00",
       "source": "api_ana"
     }
   ]
