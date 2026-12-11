@@ -5,24 +5,24 @@
     "name": "BARCELOS"
   },
   "source": "Histórico CSV + ANA HidroWebService",
-  "generated_at": "2026-12-11T02:11:33-03:00",
+  "generated_at": "2026-12-11T04:10:20-03:00",
   "status": "ok",
   "latest": {
     "date": "2026-12-11",
-    "level_avg_m": 2.87,
+    "level_avg_m": 2.872,
     "level_min_m": 2.87,
-    "level_max_m": 2.87,
+    "level_max_m": 2.88,
     "level_first_m": 2.87,
-    "level_last_m": 2.87,
-    "level_avg_cm": 287.0,
-    "samples": 9,
+    "level_last_m": 2.88,
+    "level_avg_cm": 287.15,
+    "samples": 13,
     "first_datetime": "2026-12-11 00:00:00",
-    "last_datetime": "2026-12-11 02:00:00",
+    "last_datetime": "2026-12-11 03:00:00",
     "source": "api_ana"
   },
   "variation": {
-    "last_24h_m": 0.0,
-    "last_7d_m": 0.36,
+    "last_24h_m": 0.01,
+    "last_7d_m": 0.37,
     "trend": "estável",
     "trend_basis": "last_24h_m"
   }
