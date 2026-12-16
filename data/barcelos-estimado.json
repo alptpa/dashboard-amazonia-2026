@@ -5,7 +5,7 @@
     "name": "BARCELOS"
   },
   "source": "Estimativa baseada nas estações Serrinha (14420000) e Moura (14840000)",
-  "generated_at": "2026-12-16T14:54:14-03:00",
+  "generated_at": "2026-12-16T16:37:09-03:00",
   "status": "ok",
   "official_warning": "Estimativa operacional. Não substitui a medição oficial da estação Barcelos 14480002.",
   "method": {
@@ -20,9 +20,9 @@
     "model": {
       "kind": "linear_regression",
       "coefficients": {
-        "serrinha_weight": 0.346273,
-        "moura_weight": 0.551301,
-        "intercept": -0.933522
+        "serrinha_weight": 0.346491,
+        "moura_weight": 0.552253,
+        "intercept": -0.937751
       },
       "overlap_days": 30,
       "mean_absolute_error_m": 0.015,
@@ -31,23 +31,23 @@
   },
   "latest": {
     "date": "2026-12-16",
-    "level_estimated_m": 3.29,
+    "level_estimated_m": 3.293,
     "serrinha_level_m": 6.325,
-    "moura_level_m": 3.689,
-    "serrinha_samples": 59,
-    "moura_samples": 57,
+    "moura_level_m": 3.693,
+    "serrinha_samples": 63,
+    "moura_samples": 65,
     "source": "estimated_from_serrinha_moura"
   },
   "variation": {
-    "last_24h_m": 0.048,
-    "last_7d_m": 0.788,
+    "last_24h_m": 0.051,
+    "last_7d_m": 0.792,
     "trend": "subindo",
     "trend_basis": "estimated_daily_change"
   },
   "records": [
     {
       "date": "2026-12-03",
-      "level_estimated_m": 2.502,
+      "level_estimated_m": 2.501,
       "serrinha_level_m": 4.929,
       "moura_level_m": 3.135,
       "serrinha_samples": 96,
@@ -119,7 +119,7 @@
     },
     {
       "date": "2026-12-11",
-      "level_estimated_m": 2.946,
+      "level_estimated_m": 2.947,
       "serrinha_level_m": 5.887,
       "moura_level_m": 3.34,
       "serrinha_samples": 96,
@@ -128,7 +128,7 @@
     },
     {
       "date": "2026-12-12",
-      "level_estimated_m": 3.027,
+      "level_estimated_m": 3.028,
       "serrinha_level_m": 6.038,
       "moura_level_m": 3.392,
       "serrinha_samples": 96,
@@ -146,7 +146,7 @@
     },
     {
       "date": "2026-12-14",
-      "level_estimated_m": 3.177,
+      "level_estimated_m": 3.178,
       "serrinha_level_m": 6.246,
       "moura_level_m": 3.533,
       "serrinha_samples": 96,
@@ -164,11 +164,11 @@
     },
     {
       "date": "2026-12-16",
-      "level_estimated_m": 3.29,
+      "level_estimated_m": 3.293,
       "serrinha_level_m": 6.325,
-      "moura_level_m": 3.689,
-      "serrinha_samples": 59,
-      "moura_samples": 57,
+      "moura_level_m": 3.693,
+      "serrinha_samples": 63,
+      "moura_samples": 65,
       "source": "estimated_from_serrinha_moura"
     }
   ]
