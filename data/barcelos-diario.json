@@ -5,7 +5,7 @@
     "name": "BARCELOS"
   },
   "source": "Histórico CSV + ANA HidroWebService",
-  "generated_at": "2026-12-19T05:02:58-03:00",
+  "generated_at": "2026-12-19T10:07:36-03:00",
   "status": "ok",
   "aggregation": "1 registro por dia; nível principal = média diária das leituras disponíveis",
   "records": [
@@ -34072,28 +34072,28 @@
     },
     {
       "date": "2026-12-18",
-      "level_avg_m": 3.437,
-      "level_min_m": 3.42,
+      "level_avg_m": 3.442,
+      "level_min_m": 3.43,
       "level_max_m": 3.45,
-      "level_first_m": 3.42,
+      "level_first_m": 3.43,
       "level_last_m": 3.45,
-      "level_avg_cm": 343.69,
-      "samples": 75,
-      "first_datetime": "2026-12-18 05:15:00",
+      "level_avg_cm": 344.16,
+      "samples": 55,
+      "first_datetime": "2026-12-18 10:15:00",
       "last_datetime": "2026-12-18 23:45:00",
       "source": "api_ana"
     },
     {
       "date": "2026-12-19",
-      "level_avg_m": 3.453,
+      "level_avg_m": 3.458,
       "level_min_m": 3.45,
-      "level_max_m": 3.46,
+      "level_max_m": 3.47,
       "level_first_m": 3.45,
-      "level_last_m": 3.46,
-      "level_avg_cm": 345.29,
-      "samples": 17,
+      "level_last_m": 3.47,
+      "level_avg_cm": 345.81,
+      "samples": 37,
       "first_datetime": "2026-12-19 00:00:00",
-      "last_datetime": "2026-12-19 04:00:00",
+      "last_datetime": "2026-12-19 09:00:00",
       "source": "api_ana"
     }
   ]
