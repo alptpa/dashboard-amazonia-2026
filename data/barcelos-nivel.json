@@ -5,109 +5,21 @@
     "name": "BARCELOS"
   },
   "source": "Histórico CSV + ANA HidroWebService",
-  "generated_at": "2026-12-20T17:18:53-03:00",
+  "generated_at": "2026-12-20T19:20:29-03:00",
   "status": "ok",
   "note": "Arquivo operacional com amostra recente. A base principal do projeto é diária.",
   "latest": {
-    "datetime": "2026-12-20 17:00:00",
+    "datetime": "2026-12-20 19:00:00",
     "date": "2026-12-20",
     "level_cm": 350.0,
     "level_m": 3.5,
-    "rain_mm": 0.0,
+    "rain_mm": 136.0,
     "flow_m3s": null,
-    "level_status": "0",
+    "level_status": "None",
     "station_id": "14480002",
     "source": "api_ana"
   },
   "records": [
-    {
-      "datetime": "2026-12-19 17:30:00",
-      "date": "2026-12-19",
-      "level_cm": 348.0,
-      "level_m": 3.48,
-      "rain_mm": 0.0,
-      "flow_m3s": null,
-      "level_status": "0",
-      "station_id": "14480002",
-      "source": "api_ana"
-    },
-    {
-      "datetime": "2026-12-19 17:45:00",
-      "date": "2026-12-19",
-      "level_cm": 348.0,
-      "level_m": 3.48,
-      "rain_mm": 0.0,
-      "flow_m3s": null,
-      "level_status": "0",
-      "station_id": "14480002",
-      "source": "api_ana"
-    },
-    {
-      "datetime": "2026-12-19 18:00:00",
-      "date": "2026-12-19",
-      "level_cm": 348.0,
-      "level_m": 3.48,
-      "rain_mm": 0.0,
-      "flow_m3s": null,
-      "level_status": "0",
-      "station_id": "14480002",
-      "source": "api_ana"
-    },
-    {
-      "datetime": "2026-12-19 18:15:00",
-      "date": "2026-12-19",
-      "level_cm": 348.0,
-      "level_m": 3.48,
-      "rain_mm": 0.0,
-      "flow_m3s": null,
-      "level_status": "0",
-      "station_id": "14480002",
-      "source": "api_ana"
-    },
-    {
-      "datetime": "2026-12-19 18:30:00",
-      "date": "2026-12-19",
-      "level_cm": 348.0,
-      "level_m": 3.48,
-      "rain_mm": 0.0,
-      "flow_m3s": null,
-      "level_status": "0",
-      "station_id": "14480002",
-      "source": "api_ana"
-    },
-    {
-      "datetime": "2026-12-19 18:45:00",
-      "date": "2026-12-19",
-      "level_cm": 348.0,
-      "level_m": 3.48,
-      "rain_mm": 0.0,
-      "flow_m3s": null,
-      "level_status": "0",
-      "station_id": "14480002",
-      "source": "api_ana"
-    },
-    {
-      "datetime": "2026-12-19 19:00:00",
-      "date": "2026-12-19",
-      "level_cm": 348.0,
-      "level_m": 3.48,
-      "rain_mm": 0.0,
-      "flow_m3s": null,
-      "level_status": "0",
-      "station_id": "14480002",
-      "source": "api_ana"
-    },
-    {
-      "datetime": "2026-12-19 19:15:00",
-      "date": "2026-12-19",
-      "level_cm": 348.0,
-      "level_m": 3.48,
-      "rain_mm": 0.0,
-      "flow_m3s": null,
-      "level_status": "0",
-      "station_id": "14480002",
-      "source": "api_ana"
-    },
     {
       "datetime": "2026-12-19 19:30:00",
       "date": "2026-12-19",
@@ -1018,6 +930,94 @@
       "rain_mm": 0.0,
       "flow_m3s": null,
       "level_status": "0",
+      "station_id": "14480002",
+      "source": "api_ana"
+    },
+    {
+      "datetime": "2026-12-20 17:15:00",
+      "date": "2026-12-20",
+      "level_cm": 350.0,
+      "level_m": 3.5,
+      "rain_mm": 0.0,
+      "flow_m3s": null,
+      "level_status": "0",
+      "station_id": "14480002",
+      "source": "api_ana"
+    },
+    {
+      "datetime": "2026-12-20 17:30:00",
+      "date": "2026-12-20",
+      "level_cm": 350.0,
+      "level_m": 3.5,
+      "rain_mm": 0.0,
+      "flow_m3s": null,
+      "level_status": "0",
+      "station_id": "14480002",
+      "source": "api_ana"
+    },
+    {
+      "datetime": "2026-12-20 17:45:00",
+      "date": "2026-12-20",
+      "level_cm": 350.0,
+      "level_m": 3.5,
+      "rain_mm": 0.0,
+      "flow_m3s": null,
+      "level_status": "0",
+      "station_id": "14480002",
+      "source": "api_ana"
+    },
+    {
+      "datetime": "2026-12-20 18:00:00",
+      "date": "2026-12-20",
+      "level_cm": 350.0,
+      "level_m": 3.5,
+      "rain_mm": 0.0,
+      "flow_m3s": null,
+      "level_status": "0",
+      "station_id": "14480002",
+      "source": "api_ana"
+    },
+    {
+      "datetime": "2026-12-20 18:15:00",
+      "date": "2026-12-20",
+      "level_cm": 350.0,
+      "level_m": 3.5,
+      "rain_mm": 136.0,
+      "flow_m3s": null,
+      "level_status": "None",
+      "station_id": "14480002",
+      "source": "api_ana"
+    },
+    {
+      "datetime": "2026-12-20 18:30:00",
+      "date": "2026-12-20",
+      "level_cm": 350.0,
+      "level_m": 3.5,
+      "rain_mm": 136.0,
+      "flow_m3s": null,
+      "level_status": "None",
+      "station_id": "14480002",
+      "source": "api_ana"
+    },
+    {
+      "datetime": "2026-12-20 18:45:00",
+      "date": "2026-12-20",
+      "level_cm": 350.0,
+      "level_m": 3.5,
+      "rain_mm": 136.0,
+      "flow_m3s": null,
+      "level_status": "None",
+      "station_id": "14480002",
+      "source": "api_ana"
+    },
+    {
+      "datetime": "2026-12-20 19:00:00",
+      "date": "2026-12-20",
+      "level_cm": 350.0,
+      "level_m": 3.5,
+      "rain_mm": 136.0,
+      "flow_m3s": null,
+      "level_status": "None",
       "station_id": "14480002",
       "source": "api_ana"
     }
