@@ -4,7 +4,7 @@
     "label": "SERRINHA - 14420000"
   },
   "source": "ANA HidroWebService",
-  "generated_at": "2026-12-31T14:29:06-03:00",
+  "generated_at": "2026-12-31T16:27:01-03:00",
   "status": "ok",
   "aggregation": "1 registro por dia; nível principal = média diária das leituras disponíveis",
   "records": [
@@ -465,15 +465,15 @@
     },
     {
       "date": "2026-12-31",
-      "level_avg_m": 4.984,
-      "level_min_m": 4.98,
+      "level_avg_m": 4.983,
+      "level_min_m": 4.97,
       "level_max_m": 4.99,
       "level_first_m": 4.99,
-      "level_last_m": 4.98,
-      "level_avg_cm": 498.4,
-      "samples": 55,
+      "level_last_m": 4.97,
+      "level_avg_cm": 498.3,
+      "samples": 63,
       "first_datetime": "2026-12-31 00:00:00",
-      "last_datetime": "2026-12-31 13:30:00",
+      "last_datetime": "2026-12-31 15:30:00",
       "source": "api_ana"
     }
   ]
