@@ -4,23 +4,10 @@
     "label": "MOURA - 14840000"
   },
   "source": "ANA HidroWebService",
-  "generated_at": "2026-12-31T23:03:30-03:00",
+  "generated_at": "2027-01-01T02:04:35-03:00",
   "status": "ok",
   "aggregation": "1 registro por dia; nível principal = média diária das leituras disponíveis",
   "records": [
-    {
-      "date": "2026-11-26",
-      "level_avg_m": 3.297,
-      "level_min_m": 3.15,
-      "level_max_m": 3.31,
-      "level_first_m": 3.31,
-      "level_last_m": 3.31,
-      "level_avg_cm": 329.69,
-      "samples": 87,
-      "first_datetime": "2026-11-26 00:00:00",
-      "last_datetime": "2026-11-26 23:45:00",
-      "source": "api_ana"
-    },
     {
       "date": "2026-11-27",
       "level_avg_m": 3.286,
@@ -110,6 +97,19 @@
       "samples": 96,
       "first_datetime": "2026-12-03 00:00:00",
       "last_datetime": "2026-12-03 23:45:00",
+      "source": "api_ana"
+    },
+    {
+      "date": "2026-12-04",
+      "level_avg_m": 3.119,
+      "level_min_m": 3.11,
+      "level_max_m": 3.13,
+      "level_first_m": 3.13,
+      "level_last_m": 3.11,
+      "level_avg_cm": 311.93,
+      "samples": 96,
+      "first_datetime": "2026-12-04 00:00:00",
+      "last_datetime": "2026-12-04 23:45:00",
       "source": "api_ana"
     },
     {
@@ -452,15 +452,28 @@
     },
     {
       "date": "2026-12-31",
-      "level_avg_m": 4.395,
-      "level_min_m": 4.38,
+      "level_avg_m": 4.393,
+      "level_min_m": 4.37,
       "level_max_m": 4.41,
       "level_first_m": 4.4,
       "level_last_m": 4.38,
-      "level_avg_cm": 439.47,
-      "samples": 89,
+      "level_avg_cm": 439.34,
+      "samples": 96,
       "first_datetime": "2026-12-31 00:00:00",
-      "last_datetime": "2026-12-31 22:00:00",
+      "last_datetime": "2026-12-31 23:45:00",
+      "source": "api_ana"
+    },
+    {
+      "date": "2027-01-01",
+      "level_avg_m": 4.374,
+      "level_min_m": 4.37,
+      "level_max_m": 4.38,
+      "level_first_m": 4.37,
+      "level_last_m": 4.38,
+      "level_avg_cm": 437.4,
+      "samples": 5,
+      "first_datetime": "2027-01-01 00:00:00",
+      "last_datetime": "2027-01-01 01:00:00",
       "source": "api_ana"
     }
   ]
