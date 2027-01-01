@@ -4,7 +4,7 @@
     "label": "MOURA - 14840000"
   },
   "source": "ANA HidroWebService",
-  "generated_at": "2027-01-01T10:14:15-03:00",
+  "generated_at": "2027-01-01T14:41:31-03:00",
   "status": "ok",
   "aggregation": "1 registro por dia; nível principal = média diária das leituras disponíveis",
   "records": [
@@ -469,11 +469,11 @@
       "level_min_m": 4.36,
       "level_max_m": 4.38,
       "level_first_m": 4.37,
-      "level_last_m": 4.36,
-      "level_avg_cm": 437.12,
-      "samples": 41,
+      "level_last_m": 4.37,
+      "level_avg_cm": 437.11,
+      "samples": 57,
       "first_datetime": "2027-01-01 00:00:00",
-      "last_datetime": "2027-01-01 10:00:00",
+      "last_datetime": "2027-01-01 14:00:00",
       "source": "api_ana"
     }
   ]
